@@ -172,9 +172,9 @@ MURED_train_aria_d_18_21,1
 MURED_train_aria_d_1_19,0
 MURED_train_aria_d_20_17,1
 MURED_train_aria_d_20_2,0
-MURED_train_aria_d_21_2,1
+MURED_train_aria_d_21_2,0
 MURED_train_aria_d_21_21,1
-MURED_train_aria_d_22_2,1
+MURED_train_aria_d_22_2,0
 MURED_train_aria_d_22_22,0
 MURED_train_aria_d_24_6,0
 MURED_train_aria_d_25_2,0
@@ -532,7 +532,7 @@ RFMiD_test_102,0
 RFMiD_test_103,0
 RFMiD_test_104,1
 RFMiD_test_105,0
-RFMiD_test_106,1
+RFMiD_test_106,0
 RFMiD_test_107,0
 RFMiD_test_108,0
 RFMiD_test_109,0
